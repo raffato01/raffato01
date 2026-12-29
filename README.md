@@ -1,29 +1,12 @@
-# Tommaso Raffaghello
+#  About Me:
+Hello World! I'm Tommaso, I live in Italy and I've just finished my MSc in Computer Science at the University of Genoa. I did my thesis at Liguria Digitale, where I got to build a data mart from scratch and found out I really like working with data.
 
-MSc graduate in Computer Science (Data Science and Engineering) from the University of Genoa. I work on data pipelines, data modelling and data quality.
+When I'm not doing that, I'm probably playing Magic: The Gathering, which explains a couple of the repos here.
 
-For my thesis internship at Liguria Digitale I designed and built a data mart with dbt, Dremio, Iceberg and Kestra, with automated loads and data tests. The code belongs to the company, so it isn't here.
+Some things I've worked on: [MTG Tournament Companion](https://github.com/raffato01/mtg-top8-calculator), [Yemen: The Silent Crisis](https://lucr3.github.io/exp.github.io/), [HPC matrix multiplication](https://github.com/raffato01/Polizzi_Raffaghello_Final_Project_HPC)
 
-## Projects
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/tomm.raffa) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/tommaso-raffaghello-064339336)
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [MTG Tournament Companion](https://github.com/raffato01/mtg-top8-calculator) | Estimates a player's chance of making the top cut, with a Monte Carlo simulation of the tournament | JavaScript, Web Workers |
-| [Matrix multiplication on CPU and GPU](https://github.com/raffato01/Polizzi_Raffaghello_Final_Project_HPC) | Benchmarks sequential, multi-core and GPU versions: 180 GFLOPS on CPU, about 227 on a Tesla T4 | C, OpenMP, CUDA |
-| [Yemen: The Silent Crisis](https://lucr3.github.io/exp.github.io/) | Interactive data story on conflict, food prices, education and media attention ([code](https://github.com/raffato01/exp.github.io)) | Python, D3.js |
-| [Sister-cities network analysis](https://github.com/raffato01/NA) | Finds communities in a network of 14,274 cities and simulates how altered messages spread | Python, NetworkX |
-
-The last three are university team projects.
-
-## Tools
-
-Python, SQL, dbt, Kestra, Dremio, Iceberg, PostgreSQL, SQL Server, MongoDB, Power BI, D3.js, JavaScript, C/C++, Git, Linux
-
-## Certifications
-
-- Kestra Fundamentals, Kestra (June 2026)
-- dbt Fundamentals, dbt Labs (March 2026)
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/tommaso-raffaghello-064339336) · raffaghello2001@gmail.com
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![dbt](https://img.shields.io/badge/dbt-FF694B.svg?style=for-the-badge) ![Kestra](https://img.shields.io/badge/Kestra-7C3AED.svg?style=
